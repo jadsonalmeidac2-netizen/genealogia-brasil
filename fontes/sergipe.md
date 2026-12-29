@@ -98,6 +98,23 @@ Exemplo inventado: o índice diz que Bento Jatobá casou em Estância em 1932, m
 
 *Engana:* a coleção também pode errar, então confira com outro papel. O número de imagens pode mudar um pouco de um caminho para o outro. Testado em 29/12/2026 com um livro só, de casamentos de 1930 a 1934: o título dizia Estância, e a coleção, Simão Dias. Dica de [erickfs17-spec](https://github.com/erickfs17-spec), na issue [396](https://github.com/jotage0410/genealogia-brasil/issues/396).
 
+### Simão Dias: batismos de 1877 a 1896, com um rótulo errado
+Três livros seguidos, abertos desde a primeira imagem na [coleção da igreja de Sergipe](https://www.familysearch.org/pt/search/collection/2177298). Servem para achar quem nasceu ali nesses anos, e para não procurar 1867 a 1877 no livro errado.
+
+| Batismos | Pasta | Título do livro | Imagens |
+|---|---|---|---|
+| abril de 1877 a fevereiro de 1888 | Santa Ana | "Batismos 1867, Abr-1888, Fev". **O título erra: começa em 22/04/1877** | 400 |
+| fevereiro de 1888 a agosto de 1893 | Simão Dias | "Batismos 1888, Fev-1893, Ago" | 398 |
+| agosto de 1893 a setembro de 1896 | Simão Dias | "Batismos 1893, Ago-1896, Set" | 298 |
+
+1. Entre na conta grátis, abra a coleção, vá às imagens, escolha Simão Dias, a pasta e o livro.
+2. Olhe a tabela embaixo da imagem. Ela traz a criança, os pais e os padrinhos.
+3. Achou o nome? Leia a página antes de anotar a data.
+
+Exemplo inventado: Bento Jatobá foi batizado em 1870. O título diz 1867, mas ele não está nesse livro, que só começa sete anos depois.
+
+*Engana* porque a tabela erra a data: em dois termos conferidos na página, ela dizia 1896 no lugar de 1894 e junho no lugar de julho. Também troca o nome da vila por sobrenome de gente ("Limão Dias"), e algumas páginas não têm tabela. Testado em 29/12/2026: lida a tabela dos três livros; na página, só alguns termos.
+
 ### Simão Dias: índice de batismos de 1900 a 1924
 O livro de índice da paróquia de Santa Ana está no FamilySearch, [grupo 004319636](https://www.familysearch.org/search/film/004319636), com 402 imagens. Dá o nome da criança, um dos pais, o livro, a folha e o termo. Serve para achar o ano e o termo sem folhear cada livro.
 
