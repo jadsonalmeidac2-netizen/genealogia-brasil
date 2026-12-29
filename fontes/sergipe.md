@@ -30,7 +30,7 @@ O que a busca do [acervo](https://acervo.tjse.jus.br) trazia em 29/12/2026:
 
 Exemplo inventado: "Jatobá" dá zero, mas o recibo de Bento Jatobá está nos autos da capela de São Bento.
 
-*Engana* porque a busca lê a ficha, não o manuscrito. Zero não prova que não há papel.
+*Engana* porque a busca lê a ficha, não o manuscrito. Zero não prova que não há papel. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 243](https://github.com/jotage0410/genealogia-brasil/pull/243).
 
 ## Cartórios de Aracaju que fecharam
 O 12º, o 13º, o 14º e o 15º Ofícios foram extintos no fim de 2023, e os livros deles foram para o **9º Ofício**. Foram também os de nascimento, casamento e óbito do 6º Ofício ([cronograma de fevereiro de 2024](https://www.irib.org.br/cronograma-para-desativacao-de-cartorios-e-reorganizacao-de-servicos-de-notas-e-registro-civil-em-aracaju/)). A sua certidão antiga traz um desses números? Peça a segunda via no 9º.
@@ -79,7 +79,7 @@ O livro de índice da paróquia de Santa Ana está no FamilySearch, [grupo 00431
 
 Exemplo inventado: Joana, filha de Bento Jatobá, batizada em 1918, não está na letra J, e sim na Z.
 
-*Engana* porque só traz um dos pais, e o lugar aparece como "Estância" na busca de Imagens. Não estar no índice não prova que não houve batismo. Testado em 29/12/2026: lidas as imagens 342 a 349 e 383 a 402. O resto não foi folheado.
+*Engana* porque só traz um dos pais, e o lugar aparece como "Estância" na busca de Imagens. Não estar no índice não prova que não houve batismo. Testado em 29/12/2026: lidas as imagens 342 a 349 e 383 a 402. O resto não foi folheado. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 243](https://github.com/jotage0410/genealogia-brasil/pull/243).
 
 ## Cuidados daqui
 - **Simão Dias já se chamou Anápolis**, de 1912 até o fim de 1943 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/simaodias.pdf)). Papel dessa época que diz "Anápolis" pode ser daqui, e não de [Goiás](goias.md).
