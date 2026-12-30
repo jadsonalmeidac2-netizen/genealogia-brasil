@@ -94,16 +94,16 @@ Exemplo inventado: o índice diz que Rita Curió, filha de Bento Jatobá, está 
 | Lagarto | maio de 1862 a setembro de 1878 | 394 | papel em mau estado: cerca de 110 imagens não têm tabela de nomes |
 | Nossa Senhora da Piedade | novembro de 1878 a setembro de 1894 | 398 | tabela em quase todas; a imagem 1 tem cadeado |
 | Nossa Senhora da Piedade | setembro de 1894 a abril de 1901 | 200 | a primeira e a última têm cadeado |
-| Nossa Senhora da Piedade | fevereiro de 1901 a fevereiro de 1917 | não vi | a imagem 1 tem cadeado, e a busca por nome não trouxe nada de 1902 a 1916 |
+| Nossa Senhora da Piedade | fevereiro de 1901 a fevereiro de 1917 | 400 | só a imagem 1 tem cadeado; abriram a 2, a 60, a 135, a 270 e a 399, com tabela |
 | Nossa Senhora da Piedade | índice de 1900 a 1920 | 126 | abre inteiro; dá noivo, noiva e folha |
 
 1. Casou até 1901? Abra o livro e olhe a tabela embaixo da imagem, com os noivos e os pais. Não há tabela? Leia a página: a busca por nome não acha quem está nela.
 2. Casou de 1901 a 1917? Use o índice. Vá até o ano e procure o primeiro nome do **noivo**. A imagem 1 diz qual livro vale para cada ano.
-3. Anote livro e folha para pedir o termo.
+3. O livro de 1901 parece fechado, porque começa na página com cadeado. Entre pelo meio: busque na coleção o nome dos noivos, **sem** escrever Lagarto, porque o índice dá o lugar como "Estância". Abra a imagem do resultado e digite outro número no campo "Imagem".
 
-Exemplo inventado: Bento Jatobá casou com Rita Curió em 1906. A busca por nome não traz nada, mas o índice de 1906, na letra B, dá os dois e a folha.
+Exemplo inventado: Bento Jatobá casou com Rita Curió em 1906. A busca com o lugar "Lagarto" não traz nada. O índice de 1906, na letra B, dá os dois e a folha, e a busca sem lugar abre o livro.
 
-*Engana* porque o índice não traz os pais e encurta sobrenomes, e a tabela troca nomes. Testado em 29/12/2026: três casamentos de 1901 estavam no índice e no livro. Os três primeiros livros foram percorridos pela tabela, menos as imagens sem tabela e oito que não carregaram. Do índice, só algumas páginas de 1901 a 1912. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen).
+*Engana* porque o índice não traz os pais e encurta sobrenomes, e a tabela troca nomes. Testado em 29/12/2026: três casamentos de 1901 estavam no índice e no livro. Os três primeiros livros foram percorridos pela tabela, menos as imagens sem tabela e oito que não carregaram. Do índice, só algumas páginas de 1901 a 1912. Do livro de 1901 a 1917, cinco imagens; um casamento de 1906 estava na folha que o índice dizia. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen).
 
 ### Rótulo "Estância": confira a cidade pela coleção
 Achou o registro pelo nome, o título diz "Estância" e a folha só diz "nesta freguesia"? O mesmo livro, aberto pela coleção, mostra a cidade e a paróquia.
