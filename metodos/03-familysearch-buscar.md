@@ -582,7 +582,7 @@ Exemplo inventado: às 14h40 a busca por Bento Jatobá deu 429. Você anota "429
 
 Exemplo inventado: o livro de enterros de 1912 a 1923 dá "Imagem com restrição". A busca por "Jesus", com morte em 1915, abre a imagem 96. Dali se chega ao enterro de Bento Jatobá, em 1913.
 
-*Engana* porque só funciona em livro com índice por nome, e em outros livros o cadeado cobre páginas de verdade. A cidade pode vir trocada: um dos livros de Simão Dias aparece como "Estância". E a tabela falha: numa linha ela deixou os pais de fora e trocou dias por anos. Achou a linha, leia a página. Testado em 29/12/2026, em dois livros de óbitos de Simão Dias, em Sergipe, de 1912 a 1933: só a imagem 1 estava fechada, e abriram as de 2 a 400.
+*Engana* porque só funciona em livro com índice por nome, e em outros livros o cadeado cobre páginas de verdade. A cidade pode vir trocada: um dos livros de Simão Dias aparece como "Estância". E a tabela falha: numa linha ela deixou os pais de fora e trocou dias por anos. Achou a linha, leia a página. Testado em 29/12/2026, em dois livros de óbitos de Simão Dias, em Sergipe, de 1912 a 1933: só a imagem 1 estava fechada, e abriram as de 2 a 400. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 513](https://github.com/jotage0410/genealogia-brasil/pull/513).
 
 Imagem realmente fechada ou com aviso de acesso limitado se vê num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator), de graça. Anote filme, item e número da imagem, junte várias e ligue antes de ir. Não tente adivinhar o texto testando palavras na busca.
 
