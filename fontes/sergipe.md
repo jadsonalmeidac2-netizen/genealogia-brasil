@@ -118,7 +118,7 @@ Na [coleção da igreja de Sergipe](https://www.familysearch.org/pt/search/colle
 
 Exemplo inventado: o casamento de Bento Jatobá, em 1941, não está na pasta "Simão Dias", e sim em "Annápolis".
 
-*Engana* porque a tabela demora a carregar e pode vir vazia: aí, leia a página. Imagem fechada no começo não quer dizer livro todo fechado: no de 1911 a 1922 a primeira não abriu, mas outras abriram por link direto. No de 1937 a 1939, as imagens de 196 em diante estavam fechadas, e no de 1944, as de 301 em diante. Testado em 29/12/2026: lida a tabela dos livros de 1904-05 e de 1930 a 1946, no que abre. Os de 1899 e de 1911 a 1929 não foram lidos inteiros.
+*Engana* porque a tabela demora a carregar e pode vir vazia: aí, leia a página. Imagem fechada no começo não quer dizer livro todo fechado: no de 1911 a 1922 a primeira não abriu, mas outras abriram por link direto. No de 1937 a 1939, as imagens de 196 em diante estavam fechadas, e no de 1944, as de 301 em diante. Testado em 29/12/2026: lida a tabela dos livros de 1904-05 e de 1930 a 1946, no que abre. Os de 1899 e de 1911 a 1929 não foram lidos inteiros. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 502](https://github.com/jotage0410/genealogia-brasil/pull/502).
 
 ### Simão Dias: índice de batismos de 1900 a 1924
 O livro de índice da paróquia de Santa Ana está no FamilySearch, [grupo 004319636](https://www.familysearch.org/search/film/004319636), com 402 imagens. Dá o nome da criança, um dos pais, o livro, a folha e o termo. Serve para achar o ano e o termo sem folhear cada livro.
