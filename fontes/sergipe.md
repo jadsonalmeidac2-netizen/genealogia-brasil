@@ -124,7 +124,7 @@ Outro caderno da mesma paróquia, com 200 imagens. Traz a criança, **o pai e a 
 
 Exemplo inventado: "Rita, Jé Jatobá e Mª Curió, livro 18, folha 40" aqui é a Rita do livro 19, folha 40, no outro índice.
 
-*Engana* porque começa na letra E de 1914 e acaba na J de 1922. As imagens 68 e 69 (letra D de 1917) não abrem, e delas a seta não passa: digite outro número a partir de uma página que abre. Não estar no índice não prova que não houve batismo. O índice irmão, de 1872 a 1931, abriu até a imagem 114, que está em 1882; as nove que testei adiante estavam fechadas. Testado em 29/12/2026: folheadas as outras 198 imagens atrás de um casal. A soma do livro bateu em duas crianças.
+*Engana* porque começa na letra E de 1914 e acaba na J de 1922. As imagens 68 e 69 (letra D de 1917) não abrem, e delas a seta não passa: digite outro número a partir de uma página que abre. Não estar no índice não prova que não houve batismo. O índice irmão, de 1872 a 1931, abriu até a imagem 114, que está em 1882; as nove que testei adiante estavam fechadas. Testado em 29/12/2026: folheadas as outras 198 imagens atrás de um casal. A soma do livro bateu em duas crianças. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 490](https://github.com/jotage0410/genealogia-brasil/pull/490).
 
 ## Cuidados daqui
 - **Simão Dias já se chamou Anápolis**, de 1912 até o fim de 1943 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/simaodias.pdf)). Papel dessa época que diz "Anápolis" pode ser daqui, e não de [Goiás](goias.md).
